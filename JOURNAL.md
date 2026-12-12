@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/raayuqd5zvz20zw9t63a00sp)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> So, imagine a cookie clicker but with 6 keys-> you unlock buffed keys as you progress and then you can g*mble all your progress away choose your amount to bet, then after you confirm its double or nothing The screen displays some animation, art and most importantly: HOW MANY CLICKS YOU HAVE :3
+> So, imagine a cookie clicker but with 6 keys-> you unlock buffed keys as you progress and then you can g*mble all your progress away choose your amount to bet, then after you confirm its double or nothing The screen displays some animation, art and most importantly: HOW MANY CLICKS YOU HAVE :3.  p.s. since Canadian pcb parts take so long to ship I just bought important parts on my own so no need to wait for funding approval
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ I am starting with my schematic - I was a bit confused at how to find the LED sc
 its a very fun process and over these weeks I became much more familiar with kicad:D
 
 ![image](https://halflife.hackclub-assets.com/sessions/YITT1BpIhaUfu2wESuCR2Vtd1HPsflo7/0618bd811f8e8a6cffbc0cedc2228cff8675148180cf41ea5fad131e1085aad9.png)
-I tried to do the matrix thing for 9 switches, but I didn't really understand it so I decided to go with 6 switches for now until I'm more familiar with pcb.
+I tried to do the matrix thing for 9 switches, but I didn't really understand it so I decided to go with 6 switches for now until I'm more familiar with pcb. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/YITT1BpIhaUfu2wESuCR2Vtd1HPsflo7/a596ce31db6ee704d104b5e4943f8b2cacd5bd06215b92ec85bde131c35f3571.png) rn i'm trying to fix this
 
@@ -70,10 +70,10 @@ So, as I started writing my firmware I decided that it would be funnier if I jus
 
 **2h**
 
-Today I worked on the readme and the coding ino file. I kept adding extra things to the code like some ascii art, a reset option and decided that the extra key being unlocked gives you 2 clicks per click because you deserve it after clicking this 5000 times.
+Today I worked on the readme and the coding ino file. I kept adding extra things to the code like some ascii art, a reset option and decided that the extra key being unlocked gives you 2 clicks per click because you deserve it after clicking this 5000 times. 
 I also learned a lot of github formatting which is pretty cool
 
 ![image](https://halflife.hackclub-assets.com/sessions/YITT1BpIhaUfu2wESuCR2Vtd1HPsflo7/aa3dcc55bcb540fb4d2977622de299a8bc9bfe5d7433a3c979d0b9ff81abbd9d.png)
-p.s also really happy with how I organized it this time
+p.s also really happy with how I organized it this time 
 
 ![image](https://halflife.hackclub-assets.com/sessions/YITT1BpIhaUfu2wESuCR2Vtd1HPsflo7/ab504687bdca325e1f45c4895f354caf4f3be8ca106e277fbca53b272973a183.png)
